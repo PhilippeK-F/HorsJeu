@@ -1,0 +1,9 @@
+services:
+
+  horsjeu:
+    build: .
+    container_name: horsjeu_app
+    ports:
+      - "8503:8501"
+    volumes:
+      - ./data:/app/data

@@ -1,0 +1,244 @@
+﻿académie;département;nom structure;formations assurées;établissement lié;UAI;âge entrée minimum;âge entrée maximum;alternance possible;latitude;longitude;Code_academie;Code_Departement;position
+Amiens;Somme;Micro-lycée d'Amiens;ES, L et STMG dans la voie générale et technologique, des formations dans la voie professionnelle;"Micro-lycée d'Amiens
+lycée Delambre
+3 rue Montaigne
+80 000 Amiens";0802140S;16;25;non;49.91214643033441;2.3223208784614786;20;080;49.91214643033441, 2.3223208784614786
+Besançon;Doubs;Microlycée de Valentigney;ES, L, S et STMG dans la voie générale et technologique;"Microlycée de Valentigney
+lycée Armand Peugeot
+30 Rue des Carrières
+25 700 Valentigney";0251993F;18;25;non;47.469764977037784;6.826929961864551;03;025;47.469764977037784, 6.826929961864551
+Bordeaux;Gironde;Microlycée de Tivoli à Bordeaux;ES et S dans la voie générale et technologique;"Microlycée de Tivoli
+lycée St Joseph de Tivoli
+40 Avenue d'Eysines - Cedex
+33 073 Bordeaux";0331502D;16;25;non;44.85385362327046;-0.5970924695792135;04;033;44.85385362327046, -0.5970924695792135
+Créteil;Seine-St-Denis;Microlycée du Bourget;ES et L dans la voie générale;"Microlycée du Bourget
+lycée Germaine Tillion
+48 bis, rue Anizan Cavillon
+93 350 Le Bourget";0932463X;16;25;non;48.93447901893466;2.4194619072467085;24;093;48.93447901893466, 2.4194619072467085
+La Réunion;La Réunion;Microlycée OSE 974;L et STMG dans la voie générale et technologique, des formations dans la voie professionnelle;"Microlycée OSE 974
+Lycée Ambroise Vollard 
+3 avenue Soweto
+97 410 Saint-Pierre";9741621U;16;25;non;-21.342355161755403;55.490246670663545;28;974;-21.342355161755403, 55.490246670663545
+Lyon;Rhône;E.S.P.O.I.R. à Villeurbanne;Plusieurs formations;"E.S.P.O.I.R.
+lycée Alfred de Musset
+128 Rue de la Poudrette
+69 100 Villeurbanne";0690107S;16;25;non;45.756878439576354;4.9210855575441945;10;069;45.756878439576354, 4.9210855575441945
+Martinique;Martinique;Microlycée Bissol -Le Lamentin;Une offre large de formations dans la voie professionnelle;"Microlycée Bissol
+Lycée Léopold Bissol
+Quartier Petit Manoir AV. Nelson Mandela
+97 232 Le Lamentin";9720091S;16;25;non;14.61299741232501;-60.99738028041183;31;972;14.61299741232501, -60.99738028041183
+Martinique;Martinique;Lycée de l'Insertion du LPO La Jetée - Le François;Une offre large de formations dans la voie professionnelle;"Lycée de l'Insertion du LPO La Jetée
+LPO La Jetée Le François
+Route de la Jetée
+97 240 Le François";9720771F;16;25;non;14.615021833508699;-60.90286964249261;31;972;14.615021833508699, -60.90286964249261
+Mayotte;Mayotte;LNC de Mamoudzou;ES, L, S et STMG dans la voie générale et technologique, des formations au BTS;"LNC Mamoudzou
+lycée Younoussa Bamana
+BP46
+97 600 Mamoudzou";9760127J;20;26;non;-12.780615013000046;45.22738889786269;43;976;-12.780615013000046, 45.22738889786269
+Montpellier;Pyrénées-Orientales;Microlycée de Perpignan;ES , L et S dans la voie générale;"Microlycée de Perpignan
+lycée Pablo Picasso
+120 avenue Général GILLES
+66 028 Perpignan";0660014G;16;25;non;42.697492452148346;2.9260079022900802;11;066;42.697492452148346, 2.9260079022900802
+Nantes;Mayenne;LNC 53 à Laval;Une offre large dans la voie générale et technologique, des formations dans la voie professionnelle;"LNC 53 à Laval
+lycée Réaumur
+39 Avenue Chanzy - Cedex
+53 013 Laval";0530012A;16;25;non;48.06776600923271;-0.7589294644169176;17;053;48.06776600923271, -0.7589294644169176
+Nice;Alpes-Maritimes;Microlycée de Menton;L et STMG dans la voie générale et technologique;"Microlycée de Menton
+lycée Pierre et Marie Curie
+353 Avenue Doyen Lépine
+06 500 Menton";0060027X;16;25;non;43.776548465826785;7.484669827621578;23;006;43.776548465826785, 7.484669827621578
+Orléans-Tours;Loiret;Microlycée d'Orléans;ES, L, S, STI2D et STMG dans la voie générale et technologique;"Microlycée d'Orléans 
+lycée Benjamin Franklin
+21 bis rue Eugène Vignat
+45 000 Orléans";0450051L;17;25;non;47.911159006455335;1.9108398985583877;18;045;47.911159006455335, 1.9108398985583877
+Aix-Marseille;Bouches du Rhône;Micro-lycée de Marseille;STMG dans la voie technologique, sas vers des formations professionnelles;"Micro-lycée de Marseille
+lycée Denis Diderot
+23 Boulevard Laveran
+13 013 Marseille";0130050J;17;23;non;43.32545465620047;5.414180374228703;02;013;43.32545465620047, 5.414180374228703
+Caen;Calvados;Microlycée de l'académie de Caen;ES, L, S et STMG dans la voie générale et technologique;"Microlycée de l'académie de Caen
+Lycée Rostand
+98 Route d'Ifs
+14 000 Caen";0142417B;16;25;non;49.16183466369556;-0.35194984575763344;05;014;49.16183466369556, -0.35194984575763344
+Clermont-Ferrand;Puy-de-Dôme;Microlycée de Riom;ES, STMG dans la voie générale et technologique;"Microlycée de Riom
+Lycée Virlogeux
+1, rue Général Chapsal BP 60048
+63 200 Riom";0632040A;16;25;non;45.88680059613174;3.1166299505514474;06;063;45.88680059613174, 3.1166299505514474
+Créteil;Seine-St-Denis;Nouvel Élan au Blanc Mesnil;Sas vers des formations générales, technologiques et professionnelles;"Nouvel Élan au Blanc Mesnil
+Lycée G T Mozart
+10 avenue Charles de Gaulle
+93 150 Le Blanc Mesnil";0932034F;16;18;non;48.94385962587952;2.4679598905818585;24;093;48.94385962587952, 2.4679598905818585
+Grenoble;Isère;CLEPT à Grenoble;ES, S et L dans la voie générale et technologique;"CLEPT à Grenoble
+Emmanuel Mounier
+6 av Marcellin Berthelot
+38 100 Grenoble";0380032D;16;25;non;45.56178784795942;5.343539529041184;08;038;45.56178784795942, 5.343539529041184
+Limoges;Haute-Vienne;Microlycée Utrillo à Limoges;ES et L dans la voie générale et technologique;"Microlycée Utrillo
+Lycée polyvalent Suzanne Valandon
+39 rue François Perrin
+87 000 Limoges";0870019Y;16;25;non;45.829463844113235;1.2460245846286935;22;087;45.829463844113235, 1.2460245846286935
+Lyon;Rhône;LNC de Magenta - réseau LNC;Une offre large de formations dans la voie professionnelle;"LNC Magenta - réseau LNC
+lycée Magenta
+64 rue Magenta
+69 100 Villeurbanne";0690047B;18;25;oui;45.76613926735189;4.8714046041468455;10;069;45.76613926735189, 4.8714046041468455
+Nice;Alpes-Maritimes;A.D.M.I.S. à Nice;Une offre large de formations dans la voie professionnelle;"A.D.M.I.S.
+lycée des métiers Magnan
+34 rue Auguste Renoir
+06 000 Nice";0060043P;16;25;non;43.69424463487994;7.247779583820067;23;006;43.69424463487994, 7.247779583820067
+Nice;Var;Lycée des possibles à Toulon;ES et L dans la voie générale;"Lycée des possibles
+lycée Bonaparte
+Avenue Winston Churchill
+83 097 Toulon";0831243A;18;26;non;43.12593710201877;5.926031567145824;23;083;43.12593710201877, 5.926031567145824
+Nice;Var;Microlycée seconde chance - La Seyne sur Mer;Plusieurs formations dans la voie professionnelle;"Microlycée seconde chance
+lycée Langevin
+Quartier La Farlède
+83 126 La Seyne sur Mer";0830923C;16;25;non;43.114713589608634;5.855518166664164;23;083;43.114713589608634, 5.855518166664164
+Rennes;Ille-et-Vilaine;Microlycée de Rennes;ES et L dans la voie générale;"Microlycée de Rennes
+Lycée Victor et Hélène Basch
+15 Avenue Charles Tillon
+35 000 Rennes";0352009U;17;25;non;48.126584334179064;-1.6893397892166615;14;035;48.126584334179064, -1.6893397892166615
+Toulouse;Haute-Garonne;LNC de Toulouse;ES, L, S et STMG dans la voie générale et technologique;"LNC Toulouse
+lycée Raymond Naves
+139 route d?Albi
+31 200 Toulouse";0310040A;17;25;non;43.63826281869856;1.4627798494426274;16;031;43.63826281869856, 1.4627798494426274
+Toulouse;Tarn;LNC 81 à Castres;ES et STMG dans la voie générale et technologique, des formations dans la voie professionnelle;"LNC 81
+ lycée Anne Veaute Castres
+46 Boulevard Magenta
+81 100 Castres";0810018E;18;25;non;43.60257881889958;2.2338575755835635;16;081;43.60257881889958, 2.2338575755835635
+Bordeaux;Gironde;Microlycée de Talence;ES et STMG dans la voie générale et technologique;"Microlycée de Talence
+lycée Victor Louis
+2 Avenue de Thouars
+33 400 Talence";0330126H;17;25;non;44.80165353236588;-0.5935881467244964;04;033;44.80165353236588, -0.5935881467244964
+Créteil;Seine-St-Denis;Trait d'union à Bobigny;Sas vers des formations générales, technologiques et professionnelles;"Trait d'union à Bobigny
+Lycée professionnel Alfred Costes
+146 Avenue Henri Barbusse
+93 000 Bobigny";0931198X;16;18;non;48.90870421236245;2.428207966993259;24;093;48.90870421236245, 2.428207966993259
+Créteil;Seine-St-Denis;L'auto-école à Saint-Denis;Sas vers des formations générales, technologiques et professionnelles;"L'auto-école à Saint-Denis
+Lycée de La Plaine
+70 rue George Sand
+93 200 Saint-Denis";0932667U;16;18;non;48.91522069997389;2.3652006377705472;24;093;48.91522069997389, 2.3652006377705472
+Dijon;Saône-et-Loire;LNC de Chalon-sur-Saône;ES, L, S, STMG et STI2D dans la voie générale et technologique, offre large de formations dans la voie professionnelle;"LNC de Chalon-sur-Saône
+lycée Hilaire de Chardonnet
+1 rue H. Dunant BP 70110 - Cedex
+71 321 Chalon-sur-Saône";0711422K;18;25;oui;46.802762009194886;4.865648001019906;07;071;46.802762009194886, 4.865648001019906
+Limoges;Creuse;Le réseau des possibles #23 à Saint Vaury;Une offre large de formations dans les voies professionnelle, générale et technologique;"Le réseau des possibles #23
+LP Louis Gaston Roussillat
+La Valette
+23 320 Saint Vaury";0230027E;16;25;non;46.2043179642378;1.755740584237162;22;023;46.2043179642378, 1.755740584237162
+Mayotte;Mayotte;Lycée Seconde Chance ACOUA à M tsamboro;ES, L, S et STMG dans la voie générale et technologique, des formations dans la voie professionnelle;"Lycée Seconde Chance ACOUA
+lycée polyvalent de la cité Nord
+BP 120
+97 630 M tsamboro";9760270P;16;21;non;-12.71446335860331;45.051616553782814;43;976;-12.71446335860331, 45.051616553782814
+Mayotte;Mayotte;Lycée Seconde Chance à CHIRONGUI;Plusieurs formations;"Lycée Seconde Chance CHIRONGUI
+Lycée Tani Malangui
+BP 12
+97 620 Chirongui";9760316P;16;25;non;-12.905756414108202;45.15505393102273;43;976;-12.905756414108202, 45.15505393102273
+Montpellier;Hérault;Microlycée de Castelnau le Lez;ES, L, S et STMG dans la voie générale et technologique;"Microlycée de Castelnau
+lycée Georges Pompidou
+351 av de Lattre de Tassigny
+34 172 Castelnau le Lez";0341921D;16;23;non;43.648948788555295;3.91989057061776;11;034;43.648948788555295, 3.91989057061776
+Paris;Paris;LTC-Lycée du Temps Choisi à Paris;ES, L et STMG dans la voie générale et technologique;"LTC-Lycée du Temps Choisi
+lycée Jean Lurçat
+48 avenue des Gobelins
+75 013 Paris";0753268V;16;39;non;48.83420799456895;2.353337607800063;01;075;48.83420799456895, 2.353337607800063
+Paris;Paris;Pôle Innovant Lycéen à Paris;Sas vers des formations générales, technologiques et professionnelles;"Pôle Innovant Lycéen
+Cité scolaire François Villon
+16 bis avenue Marc Sangnier
+75 013 Paris";0750690T;16;22;oui;48.826222298748995;2.3058203184226214;01;075;48.826222298748995, 2.3058203184226214
+Toulouse;Tarn-et-Garonne;LNC 82 à Montauban;ES, L, S et STMG dans la voie générale et technologique;"LNC 82
+lycée Jules Michelet
+22 Faubourg Lacapelle
+82 000 Montauban";0820020B;18;25;non;44.01315407944115;1.3614574750152593;16;082;44.01315407944115, 1.3614574750152593
+Amiens;Oise;Microlycée de Creil;L et STMG dans la voie générale et technologique;"Microlycée de Creil
+lycée Jules Uhry
+10 rue Aristide Briand
+60 100 Creil";0602148J;16;25;non;49.2587225936463;2.4738899980698963;20;060;49.2587225936463, 2.4738899980698963
+Besançon;Doubs;Microlycée de Besançon;ES, L, S et STMG dans la voie générale et technologique;"Microlycée de Besançon
+lycée Louis Pergaud
+91 bd Léon BLUM - Cedex
+25 022 Besançon";0251992E;16;25;non;47.26377370100822;6.045238348820088;03;025;47.26377370100822, 6.045238348820088
+Clermont-Ferrand;Puy-de-Dôme;réseau LNC d'Auvergne;Une offre large de formations dans les voies professionnelle, générale et technologique;"réseau LNC d'Auvergne - rectorat
+3, avenue Vercingétorix
+63 033 Clermont-Ferrand";0630081W;16;25;oui;45.772942056845444;3.087059621722393;06;063;45.772942056845444, 3.087059621722393
+Créteil;Seine-St-Denis;Second cap à Gagny;Sas vers des formations générales, technologiques et professionnelles;"Second cap à Gagny
+Lycée professionnel J B Clément
+25 Rue des trois Noyers
+93 220 Gagny";0931233K;16;18;non;48.88765281024767;2.54211943265557;24;093;48.88765281024767, 2.54211943265557
+Créteil;Val-de-Marne;Microlycée de Vitry-sur-Seine;ES, L et STMG dans la voie générale et technologique;"Microlycée de Vitry
+lycée Jean Macé
+34 rue Jules Ferry
+94 400 Vitry-sur-Seine";0942225H;16;25;non;48.80163084975916;2.4001343099039647;24;094;48.80163084975916, 2.4001343099039647
+Nantes;Maine-et-Loire;LNC 49 à Angers;ES, L, S et STMG dans la voie générale et technologique;"LNC 49 à Angers
+lycée David d'Angers
+1 RUE PAUL LANGEVIN - CEDEX 01
+49 035 Angers";0490001K;16;25;non;47.466223023595994;-0.5444200738515328;17;049;47.466223023595994, -0.5444200738515328
+Nantes;Sarthe;LNC 72 de la Sarthe Le Mans;ES, L, S et STMG dans la voie générale et technologique, des formations dans la voie professionnelle;"LNC 72 de la Sarthe Le Mans
+LPO Le Mans Sud
+128 Rue Henri Champion - Cedex 2
+72 058 Le Mans";0721094Y;16;25;non;47.982359336610465;0.22807727956556145;17;072;47.982359336610465, 0.22807727956556145
+Nantes;Vendée;LNC 85 à La Roche sur Yon;ES, L, S et STMG dans la voie générale et technologique;"LNC 85 à La Roche sur Yon
+LGT Pierre Mendes France
+BOULEVARD ARAGO - BP 815
+85 021 La Roche sur Yon";0850025R;18;25;non;46.67071876469693;-1.4447953483219604;17;085;46.67071876469693, -1.4447953483219604
+Amiens;Aisne;Microlycée de Saint-Quentin;Sas vers la voie générale et technologique, des formations dans la voie professionnelle;"Microlycée de Saint-Quentin
+Lycée Jean Bouin
+Rue Gaston Bachelard
+02 100 Saint-Quentin";0022172A;16;25;non;49.854409715218274;3.3082603511926583;20;002;49.854409715218274, 3.3082603511926583
+Bordeaux;Lot-et-Garonne;Microlycée d'Agen;Plusieurs formations dans la voie professionnelle;"Microlycée d'Agen
+lycée pro Antoine Lomet
+221 Avenue d'Italie
+47 000 Agen";0470004Z;18;25;oui;44.187328001749805;0.622918411119518;04;047;44.187328001749805, 0.622918411119518
+Créteil;Seine-et-Marne;Microlycée de Sénart;ES, L et STMG dans la voie générale et technologique;"Microlycée de Sénart
+lycée La Mare Carrée
+rue de la mare carrée
+77 550 Moissy-Cramayel";0772586T;17;26;non;48.63513702364916;2.5482904115839684;24;077;48.63513702364916, 2.5482904115839684
+Guadeloupe;Guadeloupe;Microlycée de Guadeloupe;ES, L et STMG dans la voie générale et technologique;"Microlycée de Guadeloupe
+lycée Carnot
+28 rue Jean Jaurès
+97 110 Pointe-à-Pitre";9710722H;15;25;non;16.239008331722548;-61.53707364008794;32;971;16.239008331722548, -61.53707364008794
+La Réunion;La Réunion;Microlycée de l'Est;Une offre large de formations dans les voies professionnelle, générale et technologique;"Microlycée de l'Est
+Lycée des Métiers de la Maintenance
+Patu de Rosemont
+72 rue Joseph Hubert
+97 470 Saint-Benoit";9741622V;16;25;non;-21.0385551634939;55.71504200281714;28;974;-21.0385551634939, 55.71504200281714
+Lille;Nord;LNC du pays de Condé-sur-l'Escaut;Une offre large de formations dans la voie professionnelle;"LNC du pays de Condé
+LPO du pays de Condé 
+2 rue Jean Monnet
+59 163 Condé-sur-l'Escaut";0596854E;18;25;non;50.46175198064292;3.583239328566915;09;059;50.46175198064292, 3.583239328566915
+Martinique;Martinique;Lycée Nouvelle Chance du LP - La Trinité;Un sas vers les formations générales, technologiques et professionnelles;"Lycée Nouvelle Chance du LP Trinité
+Lycée Professionnel Frantz Fanon, Cité Scolaire
+97 220 La Trinité";9720350Y;16;25;non;14.74684276428781;-60.94895003414217;31;972;14.74684276428781, -60.94895003414217
+Montpellier;Gard;Microlycée de Nîmes;ES, L, S et STMG dans la voie générale et technologique;"Microlycée de Nîmes
+LPO Ernest Hemingway
+98 avenue Jean Jaurès
+30 900 Nîmes";0301659R;17;21;non;43.82596147398585;4.353239707908006;11;030;43.82596147398585, 4.353239707908006
+Nantes;Loire-Atlantique;LNC 44 à Nantes;ES, L, S et STMG dans la voie générale et technologique;"LNC 44
+lycée La Colinière à Nantes
+129 RUE DU LANDREAU - CEDEX 3
+44 319 Nantes";0440086E;18;23;non;47.23679414709965;-1.5124099058282097;17;044;47.23679414709965, -1.5124099058282097
+Paris;Paris;Microlycée de Paris;ES et L dans la voie générale;"Microlycée de Paris
+lycée François Villon
+10-16, avenue Marc Sangnier
+75 014 Paris";0750690T;16;25;non;48.826222298748995;2.3058203184226214;01;075;48.826222298748995, 2.3058203184226214
+Poitiers;Deux-Sèvres;Microlycée de l'Académie de Poitiers - Saint-Maixent-L'école;ES et L dans la voie générale;"Microlycée de l'Académie de Poitiers
+LPO du Haut Val de Sèvre
+22 rue du panier fleuri
+79 400 Saint-Maixent-L'école";0791188M;17;25;non;46.41126022532;-0.21990448706545093;13;079;46.41126022532, -0.21990448706545093
+Reims;Marne;Microlycée 51 à Reims;ES, L, S, STMG et STI2D dans la voie générale et technologique, des formations dans la voie professionnelle;"Microlycée 51
+lycée Georges Brière à Reims
+2 rue Vauban
+51 100 Reims";0512163Z;16;25;oui;49.22369097053217;4.027750337502952;19;051;49.22369097053217, 4.027750337502952
+Rouen;Eure;Microlycée 276 d'Évreux;ES, L et STMG dans la voie générale et technologique;"Microlycée 276 d'Évreux
+lycée Aristide Briand
+2, rue Pierre Sémard - CS 73126 - Cedex
+27 031 Évreux";0271870L;16;25;non;49.01670093304808;1.1562496091952008;21;027;49.01670093304808, 1.1562496091952008
+Versailles;Hauts-de-Seine;LNC des Hauts de Seine - Chatenay Malabry;ES, L et STMG dans la voie générale et technologique;"LNC des Hauts de Seine
+lycée Emmanuel Mounier
+35 Rue des Prés Hauts
+92 290 Chantenay Malabry";0920135X;16;22;non;48.76898571363668;2.277245906236283;25;092;48.76898571363668, 2.277245906236283
+Versailles;Val-d'Oise;LNC de Cergy-Pontoise;ES, L et STMG dans la voie générale et technologique;"LNC de Cergy-Pontoise
+lycée Kastler
+26, avenue de la Palette
+95 000 Cergy-Pontoise";0951399E;17;24;non;49.03466919679982;2.0847198446121924;25;095;49.03466919679982, 2.0847198446121924
+Versailles;Yvelines;Lycée Des Possibles - La Celle-Saint-Cloud;Une offre large de formations dans la voie professionnelle;"Lycée Des Possibles
+Lycée polyvalent Corneille Pôle Tertiaire
+52 avenue Pasteur
+78 170 La Celle-Saint-Cloud";0782822U;16;25;non;48.846219749553725;2.1370639634984654;25;078;48.846219749553725, 2.1370639634984654
